@@ -29,7 +29,8 @@ static void swap_ints(int *array, size_t size, size_t a, size_t b)
  *
  * Return: Final index of the pivot element
  */
-static size_t lomuto_partition(int *array, size_t size, size_t low, size_t high)
+static size_t lomuto_partition(
+	int *array, size_t size, size_t low, size_t high)
 {
 	int pivot;
 	size_t i, j;
