@@ -28,10 +28,11 @@ static void swap_nodes(listint_t **list, listint_t *left, listint_t *right)
 }
 
 /**
- * insertion_sort_list - Sorts a doubly linked list of integers in ascending order
+ * insertion_sort_list - Sorts a doubly linked list in ascending order
  * @list: Double pointer to the head of the doubly linked list
  */
-void insertion_sort_list(listint_t **list)
+void insertion_sort_list(
+	listint_t **list)
 {
 	listint_t *curr, *mover, *next_unvisited;
 
